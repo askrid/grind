@@ -1,0 +1,388 @@
+topic	problem	difficulty	title
+array/hashing	2053	Easy	Kth Distinct String in an Array
+array/hashing	454	Medium	4Sum II
+array/hashing	187	Medium	Repeated DNA Sequences
+array/hashing	1010	Medium	Pairs of Songs With Total Durations Divisible by 60
+array/hashing	2352	Medium	Equal Row and Column Pairs
+array/two_pointers	42	Hard	Trapping Rain Water
+array/two_pointers	3884	Easy	First Matching Character From Both Ends
+array/two_pointers	611	Medium	Valid Triangle Number
+array/two_pointers	881	Medium	Boats to Save People
+array/two_pointers	2563	Medium	Count the Number of Fair Pairs
+array/two_pointers	1498	Medium	Number of Subsequences That Satisfy the Given Sum Condition
+array/two_pointers	15	Medium	3Sum
+array/sliding_window	3411	Easy	Maximum Subarray With Equal Products
+array/sliding_window	76	Hard	Minimum Window Substring
+array/sliding_window	992	Hard	Subarrays with K Different Integers
+array/sliding_window	1004	Medium	Max Consecutive Ones III
+array/sliding_window	1358	Medium	Number of Substrings Containing All Three Characters
+array/sliding_window	1438	Medium	Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit
+array/sliding_window	395	Medium	Longest Substring with At Least K Repeating Characters
+array/sliding_window	2444	Hard	Count Subarrays With Fixed Bounds
+array/sliding_window	3	Medium	Longest Substring Without Repeating Characters
+array/sliding_window	209	Medium	Minimum Size Subarray Sum
+array/prefix_sum	560	Medium	Subarray Sum Equals K
+array/prefix_sum	848	Medium	Shifting Letters
+array/prefix_sum	304	Medium	Range Sum Query 2D - Immutable
+array/prefix_sum	1109	Medium	Corporate Flight Bookings
+array/prefix_sum	525	Medium	Contiguous Array
+array/prefix_sum	1094	Medium	Car Pooling
+array/prefix_sum	974	Medium	Subarray Sums Divisible by K
+array/prefix_sum	1074	Hard	Number of Submatrices That Sum to Target
+search/binary_search	875	Medium	Koko Eating Bananas
+search/binary_search	1201	Medium	Ugly Number III
+search/binary_search	1482	Medium	Minimum Number of Days to Make m Bouquets
+search/binary_search	81	Medium	Search in Rotated Sorted Array II
+search/binary_search	378	Medium	Kth Smallest Element in a Sorted Matrix
+search/binary_search	719	Hard	Find K-th Smallest Pair Distance
+search/binary_search	410	Hard	Split Array Largest Sum
+search/binary_search	34	Medium	Find First and Last Position of Element in Sorted Array
+search/binary_search	33	Medium	Search in Rotated Sorted Array
+structures/linked_list	707	Medium	Design Linked List
+structures/linked_list	143	Medium	Reorder List
+structures/linked_list	445	Medium	Add Two Numbers II
+structures/linked_list	1171	Medium	Remove Zero Sum Consecutive Nodes from Linked List
+structures/linked_list	430	Medium	Flatten a Multilevel Doubly Linked List
+structures/linked_list	2487	Medium	Remove Nodes From Linked List
+structures/linked_list	206	Easy	Reverse Linked List
+structures/linked_list	148	Medium	Sort List
+structures/linked_list	142	Medium	Linked List Cycle II
+structures/linked_list	25	Hard	Reverse Nodes in k-Group
+array/monotonic	239	Hard	Sliding Window Maximum
+array/monotonic	84	Hard	Largest Rectangle in Histogram
+array/monotonic	503	Medium	Next Greater Element II
+array/monotonic	316	Medium	Remove Duplicate Letters
+array/monotonic	907	Medium	Sum of Subarray Minimums
+array/monotonic	402	Medium	Remove K Digits
+array/monotonic	862	Hard	Shortest Subarray with Sum at Least K
+array/monotonic	85	Hard	Maximal Rectangle
+array/monotonic	739	Medium	Daily Temperatures
+structures/stack_queue	895	Hard	Maximum Frequency Stack
+structures/stack_queue	3561	Medium	Resulting String After Adjacent Removals
+structures/stack_queue	946	Medium	Validate Stack Sequences
+structures/stack_queue	1381	Medium	Design a Stack With Increment Operation
+structures/stack_queue	636	Medium	Exclusive Time of Functions
+structures/stack_queue	716	Hard	Max Stack
+structures/stack_queue	155	Medium	Min Stack
+structures/stack_queue	232	Easy	Implement Queue using Stacks
+array/intervals	56	Medium	Merge Intervals
+array/intervals	252	Easy	Meeting Rooms
+array/intervals	435	Medium	Non-overlapping Intervals
+array/intervals	986	Medium	Interval List Intersections
+array/intervals	253	Medium	Meeting Rooms II
+array/intervals	729	Medium	My Calendar I
+array/intervals	2406	Medium	Divide Intervals Into Minimum Number of Groups
+array/intervals	759	Hard	Employee Free Time
+array/intervals	1851	Hard	Minimum Interval to Include Each Query
+tree/traversal	94	Easy	Binary Tree Inorder Traversal
+tree/traversal	3331	Medium	Find Subtree Sizes After Changes
+tree/traversal	572	Easy	Subtree of Another Tree
+tree/traversal	116	Medium	Populating Next Right Pointers in Each Node
+tree/traversal	662	Medium	Maximum Width of Binary Tree
+tree/traversal	1161	Medium	Maximum Level Sum of a Binary Tree
+tree/traversal	314	Medium	Binary Tree Vertical Order Traversal
+tree/traversal	987	Hard	Vertical Order Traversal of a Binary Tree
+tree/traversal	102	Medium	Binary Tree Level Order Traversal
+tree/traversal	145	Easy	Binary Tree Postorder Traversal
+tree/construct	297	Hard	Serialize and Deserialize Binary Tree
+tree/construct	1008	Medium	Construct Binary Search Tree from Preorder Traversal
+tree/construct	654	Medium	Maximum Binary Tree
+tree/construct	889	Medium	Construct Binary Tree from Preorder and Postorder Traversal
+tree/construct	1028	Hard	Recover a Tree From Preorder Traversal
+tree/construct	105	Medium	Construct Binary Tree from Preorder and Inorder Traversal
+structures/bst	235	Medium	Lowest Common Ancestor of a Binary Search Tree
+structures/bst	450	Medium	Delete Node in a BST
+structures/bst	701	Medium	Insert into a Binary Search Tree
+structures/bst	669	Medium	Trim a Binary Search Tree
+structures/bst	99	Medium	Recover Binary Search Tree
+structures/bst	449	Medium	Serialize and Deserialize BST
+structures/bst	285	Medium	Inorder Successor in BST
+structures/bst	1373	Hard	Maximum Sum BST in Binary Tree
+tree/lca	236	Medium	Lowest Common Ancestor of a Binary Tree
+tree/lca	1483	Hard	Kth Ancestor of a Tree Node
+tree/lca	1123	Medium	Lowest Common Ancestor of Deepest Leaves
+tree/lca	1650	Medium	Lowest Common Ancestor of a Binary Tree III
+tree/lca	1644	Medium	Lowest Common Ancestor of a Binary Tree II
+tree/lca	2096	Medium	Step-By-Step Directions From a Binary Tree Node to Another
+tree/lca	2846	Hard	Minimum Edge Weight Equilibrium Queries in a Tree
+tree/tree_dp	834	Hard	Sum of Distances in Tree
+tree/tree_dp	337	Medium	House Robber III
+tree/tree_dp	687	Medium	Longest Univalue Path
+tree/tree_dp	979	Medium	Distribute Coins in Binary Tree
+tree/tree_dp	310	Medium	Minimum Height Trees
+tree/tree_dp	968	Hard	Binary Tree Cameras
+tree/tree_dp	2246	Hard	Longest Path With Different Adjacent Characters
+tree/tree_dp	543	Easy	Diameter of Binary Tree
+tree/tree_dp	124	Hard	Binary Tree Maximum Path Sum
+structures/heap	23	Hard	Merge k Sorted Lists
+structures/heap	295	Hard	Find Median from Data Stream
+structures/heap	347	Medium	Top K Frequent Elements
+structures/heap	767	Medium	Reorganize String
+structures/heap	1642	Medium	Furthest Building You Can Reach
+structures/heap	632	Hard	Smallest Range Covering Elements from K Lists
+structures/heap	857	Hard	Minimum Cost to Hire K Workers
+structures/heap	480	Hard	Sliding Window Median
+search/backtracking	90	Medium	Subsets II
+search/backtracking	47	Medium	Permutations II
+search/backtracking	51	Hard	N-Queens
+search/backtracking	216	Medium	Combination Sum III
+search/backtracking	40	Medium	Combination Sum II
+search/backtracking	698	Medium	Partition to K Equal Sum Subsets
+search/backtracking	473	Medium	Matchsticks to Square
+search/backtracking	37	Hard	Sudoku Solver
+search/backtracking	282	Hard	Expression Add Operators
+search/backtracking	39	Medium	Combination Sum
+graph/traversal	1992	Medium	Find All Groups of Farmland
+graph/traversal	542	Medium	01 Matrix
+graph/traversal	785	Medium	Is Graph Bipartite?
+graph/traversal	1091	Medium	Shortest Path in Binary Matrix
+graph/traversal	934	Medium	Shortest Bridge
+graph/traversal	752	Medium	Open the Lock
+graph/traversal	317	Hard	Shortest Distance from All Buildings
+graph/traversal	1293	Hard	Shortest Path in a Grid with Obstacles Elimination
+graph/traversal	827	Hard	Making A Large Island
+graph/traversal	200	Medium	Number of Islands
+graph/topological_sort	1136	Medium	Parallel Courses
+graph/topological_sort	802	Medium	Find Eventual Safe States
+graph/topological_sort	2115	Medium	Find All Possible Recipes from Given Supplies
+graph/topological_sort	269	Hard	Alien Dictionary
+graph/topological_sort	1203	Hard	Sort Items by Groups Respecting Dependencies
+graph/topological_sort	2050	Hard	Parallel Courses III
+graph/topological_sort	210	Medium	Course Schedule II
+graph/shortest_path	1334	Medium	Find the City With the Smallest Number of Neighbors at a Threshold Distance
+graph/shortest_path	1514	Medium	Path with Maximum Probability
+graph/shortest_path	787	Medium	Cheapest Flights Within K Stops
+graph/shortest_path	1631	Medium	Path With Minimum Effort
+graph/shortest_path	1976	Medium	Number of Ways to Arrive at Destination
+graph/shortest_path	1368	Hard	Minimum Cost to Make at Least One Valid Path in a Grid
+graph/shortest_path	882	Hard	Reachable Nodes In Subdivided Graph
+graph/shortest_path	743	Medium	Network Delay Time
+structures/dsu	684	Medium	Redundant Connection
+structures/dsu	1202	Medium	Smallest String With Swaps
+structures/dsu	261	Medium	Graph Valid Tree
+structures/dsu	323	Medium	Number of Connected Components in an Undirected Graph
+structures/dsu	721	Medium	Accounts Merge
+structures/dsu	990	Medium	Satisfiability of Equality Equations
+structures/dsu	1319	Medium	Number of Operations to Make Network Connected
+structures/dsu	952	Hard	Largest Component Size by Common Factor
+structures/dsu	1697	Hard	Checking Existence of Edge Length Limited Paths
+structures/dsu	2421	Hard	Number of Good Paths
+structures/dsu	399	Medium	Evaluate Division
+structures/trie	212	Hard	Word Search II
+structures/trie	421	Medium	Maximum XOR of Two Numbers in an Array
+structures/trie	648	Medium	Replace Words
+structures/trie	677	Medium	Map Sum Pairs
+structures/trie	1268	Medium	Search Suggestions System
+structures/trie	642	Hard	Design Search Autocomplete System
+structures/trie	1707	Hard	Maximum XOR With an Element From Array
+structures/trie	472	Hard	Concatenated Words
+structures/trie	208	Medium	Implement Trie (Prefix Tree)
+dp/linear	3041	Hard	Maximize Consecutive Elements in an Array After Modification
+dp/linear	3983	Medium	Subsequence After One Replacement
+dp/linear	3738	Medium	Longest Non-Decreasing Subarray After Replacing at Most One Element
+dp/linear	3872	Medium	Longest Arithmetic Sequence After Changing At Most One Element
+dp/linear	3500	Hard	Minimum Cost to Divide Array Into Subarrays
+dp/linear	309	Medium	Best Time to Buy and Sell Stock with Cooldown
+dp/linear	91	Medium	Decode Ways
+dp/linear	213	Medium	House Robber II
+dp/linear	740	Medium	Delete and Earn
+dp/linear	935	Medium	Knight Dialer
+dp/linear	1235	Hard	Maximum Profit in Job Scheduling
+dp/linear	53	Medium	Maximum Subarray
+dp/linear	198	Medium	House Robber
+dp/linear	139	Medium	Word Break
+dp/grid	2088	Hard	Count Fertile Pyramids in a Land
+dp/grid	1277	Medium	Count Square Submatrices with All Ones
+dp/grid	931	Medium	Minimum Falling Path Sum
+dp/grid	174	Hard	Dungeon Game
+dp/grid	1463	Hard	Cherry Pickup II
+dp/grid	741	Hard	Cherry Pickup
+dp/grid	64	Medium	Minimum Path Sum
+dp/grid	221	Medium	Maximal Square
+dp/knapsack	322	Medium	Coin Change
+dp/knapsack	3946	Medium	Maximum Number of Items From Sale I
+dp/knapsack	377	Medium	Combination Sum IV
+dp/knapsack	518	Medium	Coin Change II
+dp/knapsack	1049	Medium	Last Stone Weight II
+dp/knapsack	279	Medium	Perfect Squares
+dp/knapsack	474	Medium	Ones and Zeroes
+dp/knapsack	879	Hard	Profitable Schemes
+dp/sequences	72	Medium	Edit Distance
+dp/sequences	1143	Medium	Longest Common Subsequence
+dp/sequences	583	Medium	Delete Operation for Two Strings
+dp/sequences	718	Medium	Maximum Length of Repeated Subarray
+dp/sequences	115	Hard	Distinct Subsequences
+dp/sequences	1092	Hard	Shortest Common Supersequence
+dp/sequences	44	Hard	Wildcard Matching
+dp/lis	300	Medium	Longest Increasing Subsequence
+dp/lis	646	Medium	Maximum Length of Pair Chain
+dp/lis	368	Medium	Largest Divisible Subset
+dp/lis	1048	Medium	Longest String Chain
+dp/lis	1671	Hard	Minimum Number of Removals to Make Mountain Array
+dp/lis	354	Hard	Russian Doll Envelopes
+array/greedy	3947	Medium	Maximum Number of Items From Sale II
+array/greedy	3732	Medium	Maximum Product of Three Elements After One Replacement
+array/greedy	667	Medium	Beautiful Arrangement II
+array/greedy	763	Medium	Partition Labels
+array/greedy	1029	Medium	Two City Scheduling
+array/greedy	406	Medium	Queue Reconstruction by Height
+array/greedy	330	Hard	Patching Array
+array/greedy	871	Hard	Minimum Number of Refueling Stops
+array/greedy	55	Medium	Jump Game
+array/greedy	45	Medium	Jump Game II
+array/greedy	134	Medium	Gas Station
+array/greedy	135	Hard	Candy
+array/greedy	621	Medium	Task Scheduler
+array/sorting	75	Medium	Sort Colors
+array/sorting	973	Medium	K Closest Points to Origin
+array/sorting	179	Medium	Largest Number
+array/sorting	324	Medium	Wiggle Sort II
+array/sorting	164	Medium	Maximum Gap
+array/sorting	912	Medium	Sort an Array
+array/sorting	215	Medium	Kth Largest Element in an Array
+array/matrix	240	Medium	Search a 2D Matrix II
+array/matrix	59	Medium	Spiral Matrix II
+array/matrix	498	Medium	Diagonal Traverse
+array/matrix	1861	Medium	Rotating the Box
+array/matrix	885	Medium	Spiral Matrix III
+array/matrix	48	Medium	Rotate Image
+array/matrix	54	Medium	Spiral Matrix
+array/matrix	73	Medium	Set Matrix Zeroes
+string/palindrome	647	Medium	Palindromic Substrings
+string/palindrome	680	Easy	Valid Palindrome II
+string/palindrome	132	Hard	Palindrome Partitioning II
+string/palindrome	336	Hard	Palindrome Pairs
+string/palindrome	5	Medium	Longest Palindromic Substring
+math/bits	268	Easy	Missing Number
+math/bits	338	Easy	Counting Bits
+math/bits	260	Medium	Single Number III
+math/bits	371	Medium	Sum of Two Integers
+math/bits	318	Medium	Maximum Product of Word Lengths
+math/bits	1310	Medium	XOR Queries of a Subarray
+math/bits	477	Medium	Total Hamming Distance
+math/bits	137	Medium	Single Number II
+structures/combined	380	Medium	Insert Delete GetRandom O(1)
+structures/combined	432	Hard	All O`one Data Structure
+structures/combined	1396	Medium	Design Underground System
+structures/combined	1146	Medium	Snapshot Array
+structures/combined	362	Medium	Design Hit Counter
+structures/combined	355	Medium	Design Twitter
+structures/combined	2034	Medium	Stock Price Fluctuation
+structures/combined	588	Hard	Design In-Memory File System
+structures/ring_buffer	622	Medium	Design Circular Queue
+structures/ring_buffer	641	Medium	Design Circular Deque
+structures/ring_buffer	1670	Medium	Design Front Middle Back Queue
+structures/ring_buffer	346	Easy	Moving Average from Data Stream
+structures/hash_map	706	Easy	Design HashMap
+structures/hash_map	705	Easy	Design HashSet
+structures/lru_cache	146	Medium	LRU Cache
+string/parsing	271	Medium	Encode and Decode Strings
+string/parsing	385	Medium	Mini Parser
+string/parsing	772	Hard	Basic Calculator III
+string/parsing	736	Hard	Parse Lisp Expression
+string/parsing	726	Hard	Number of Atoms
+string/parsing	1106	Hard	Parsing A Boolean Expression
+string/parsing	224	Hard	Basic Calculator
+string/parsing	227	Medium	Basic Calculator II
+string/parsing	394	Medium	Decode String
+array/in_place	31	Medium	Next Permutation
+array/in_place	41	Hard	First Missing Positive
+array/in_place	442	Medium	Find All Duplicates in an Array
+array/in_place	229	Medium	Majority Element II
+array/in_place	556	Medium	Next Greater Element III
+array/in_place	189	Medium	Rotate Array
+array/in_place	169	Easy	Majority Element
+dp/interval	1547	Hard	Minimum Cost to Cut a Stick
+dp/interval	516	Medium	Longest Palindromic Subsequence
+dp/interval	312	Hard	Burst Balloons
+dp/interval	486	Medium	Predict the Winner
+dp/interval	1039	Medium	Minimum Score Triangulation of Polygon
+dp/interval	375	Medium	Guess Number Higher or Lower II
+dp/interval	1000	Hard	Minimum Cost to Merge Stones
+dp/interval	664	Hard	Strange Printer
+dp/bitmask	3530	Hard	Maximum Profit from Valid Topological Order in DAG
+dp/bitmask	526	Medium	Beautiful Arrangement
+dp/bitmask	1986	Medium	Minimum Number of Work Sessions to Finish the Tasks
+dp/bitmask	1879	Hard	Minimum XOR Sum of Two Arrays
+dp/bitmask	1494	Hard	Parallel Courses II
+dp/bitmask	847	Hard	Shortest Path Visiting All Nodes
+dp/bitmask	464	Medium	Can I Win
+dp/bitmask	1125	Hard	Smallest Sufficient Team
+dp/bitmask	943	Hard	Find the Shortest Superstring
+dp/monotonic_queue	1696	Medium	Jump Game VI
+dp/monotonic_queue	1425	Hard	Constrained Subsequence Sum
+dp/monotonic_queue	2944	Medium	Minimum Number of Coins for Fruits
+dp/monotonic_queue	1499	Hard	Max Value of Equation
+graph/mst	1135	Medium	Connecting Cities With Minimum Cost
+graph/mst	1584	Medium	Min Cost to Connect All Points
+graph/mst	1168	Hard	Optimize Water Distribution in a Village
+graph/mst	1489	Hard	Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree
+graph/connectivity	1192	Hard	Critical Connections in a Network
+graph/connectivity	2685	Medium	Count the Number of Complete Components
+graph/connectivity	1568	Hard	Minimum Number of Days to Disconnect Island
+graph/connectivity	2360	Hard	Longest Cycle in a Graph
+string/matching	459	Easy	Repeated Substring Pattern
+string/matching	686	Medium	Repeated String Match
+string/matching	1392	Hard	Longest Happy Prefix
+string/matching	214	Hard	Shortest Palindrome
+string/matching	28	Easy	Find the Index of the First Occurrence in a String
+string/rolling_hash	1044	Hard	Longest Duplicate Substring
+string/rolling_hash	1062	Medium	Longest Repeating Substring
+string/rolling_hash	2156	Hard	Find Substring With Given Hash Value
+string/rolling_hash	1316	Hard	Distinct Echo Substrings
+range_query/fenwick	315	Hard	Count of Smaller Numbers After Self
+range_query/fenwick	308	Medium	Range Sum Query 2D - Mutable
+range_query/fenwick	493	Hard	Reverse Pairs
+range_query/fenwick	327	Hard	Count of Range Sum
+range_query/fenwick	1649	Hard	Create Sorted Array through Instructions
+range_query/fenwick	2179	Hard	Count Good Triplets in an Array
+range_query/segment_tree	307	Medium	Range Sum Query - Mutable
+range_query/segment_tree	2407	Hard	Longest Increasing Subsequence II
+range_query/segment_tree	3165	Hard	Maximum Sum of Subsequence With Non-adjacent Elements
+range_query/segment_tree	1157	Hard	Online Majority Element In Subarray
+structures/lfu_cache	460	Hard	LFU Cache
+math/number_theory	204	Medium	Count Primes
+math/number_theory	264	Medium	Ugly Number II
+math/number_theory	372	Medium	Super Pow
+math/number_theory	1922	Medium	Count Good Numbers
+math/number_theory	2523	Medium	Closest Prime Numbers in Range
+math/number_theory	1735	Hard	Count Ways to Make Array With Product
+math/number_theory	50	Medium	Pow(x, n)
+math/random	384	Medium	Shuffle an Array
+math/random	382	Medium	Linked List Random Node
+math/random	528	Medium	Random Pick with Weight
+math/random	398	Medium	Random Pick Index
+math/random	470	Medium	Implement Rand10() Using Rand7()
+math/random	519	Medium	Random Flip Matrix
+math/random	710	Hard	Random Pick with Blacklist
+dp/digit	2376	Hard	Count Special Integers
+dp/digit	357	Medium	Count Numbers with Unique Digits
+dp/digit	902	Hard	Numbers At Most N Given Digit Set
+dp/digit	233	Hard	Number of Digit One
+dp/digit	600	Hard	Non-negative Integers without Consecutive Ones
+dp/digit	2719	Hard	Count of Integers
+graph/bipartite_matching	1820	Medium	Maximum Number of Accepted Invitations
+graph/bipartite_matching	1349	Hard	Maximum Students Taking Exam
+graph/bipartite_matching	2123	Hard	Minimum Operations to Remove Adjacent Ones in Matrix
+graph/euler_path	332	Hard	Reconstruct Itinerary
+graph/euler_path	2097	Hard	Valid Arrangement of Pairs
+graph/euler_path	753	Hard	Cracking the Safe
+range_query/lazy_segment_tree	732	Hard	My Calendar III
+range_query/lazy_segment_tree	699	Hard	Falling Squares
+range_query/lazy_segment_tree	715	Hard	Range Module
+range_query/lazy_segment_tree	850	Hard	Rectangle Area II
+range_query/sparse_table	1521	Hard	Find a Value of a Mysterious Function Closest to Target
+tree/euler_tour	2322	Hard	Minimum Score After Removals on a Tree
+tree/euler_tour	3515	Hard	Shortest Path in a Weighted Tree
+search/meet_in_the_middle	1755	Hard	Closest Subsequence Sum
+search/meet_in_the_middle	2035	Hard	Partition Array Into Two Arrays to Minimize Sum Difference
+search/meet_in_the_middle	805	Hard	Split Array With Same Average
+structures/skip_list	1206	Hard	Design Skiplist
+math/matrix_power	552	Hard	Student Attendance Record II
+math/matrix_power	1220	Hard	Count Vowels Permutation
+math/matrix_power	509	Easy	Fibonacci Number
+math/geometry	593	Medium	Valid Square
+math/geometry	939	Medium	Minimum Area Rectangle
+math/geometry	587	Hard	Erect the Fence
+math/geometry	1453	Hard	Maximum Number of Darts Inside of a Circular Dartboard
+math/geometry	149	Hard	Max Points on a Line

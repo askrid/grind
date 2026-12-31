@@ -1,0 +1,46 @@
+date	problem	grade	note
+2026-11-21	42	-	-
+2026-11-21	212	-	-
+2026-11-21	23	-	-
+2026-11-21	3041	-	-
+2026-11-21	322	-	-
+2026-11-21	94	-	-
+2026-11-21	3331	2	Rewired the parents while still walking them; a parameter hid the member of the same name
+2026-11-24	300	-	-
+2026-11-24	146	3	-
+2026-11-24	560	3	-
+2026-11-24	3411	2	Moved r before reading a[r]; then the shrink step was wrong
+2026-11-24	76	3	-
+2026-11-25	239	3	First with a tree in O(n log n), then the deque
+2026-11-25	56	3	-
+2026-11-25	295	3	-
+2026-11-25	875	3	-
+2026-11-25	72	3	-
+2026-11-26	684	2	find() took only -1 as a root, but roots store any negative rank
+2026-11-26	236	3	Also did the iterative version
+2026-11-27	235	-	-
+2026-11-27	3946	-	-
+2026-12-01	3947	-	-
+2026-12-01	1201	1	Simulated every number, too slow. Needs binary search on the answer + inclusion-exclusion
+2026-12-02	1135	-	-
+2026-12-02	1584	2	Prim pushed only edges to larger indices; it needs all vertices still outside
+2026-12-02	1202	-	-
+2026-12-03	895	1	One heap entry per value instead of per push
+2026-12-03	380	3	-
+2026-12-03	432	3	-
+2026-12-04	3884	-	-
+2026-12-05	3561	-	-
+2026-12-05	3612	2	Inserted a deque into itself: iterators die when it grows
+2026-12-12	3983	-	-
+2026-12-12	3732	-	-
+2026-12-13	1844	-	-
+2026-12-13	848	-	-
+2026-12-14	2088	2	`continue` on a 0 cell skipped resetting its dp value
+2026-12-15	1992	-	-
+2026-12-16	3738	3	Correct with two passes, but hard to explain. The 3-state dp is easier
+2026-12-17	3872	2	Joined left and right without counting the replaced element; missed one-sided joins
+2026-12-18	3500	3	-
+2026-12-29	3530	1	Tried greedy; a small counterexample breaks it. Bitmask DP was new
+2026-12-30	2053	-	-
+2026-12-30	526	3	One day after learning the pattern
+2026-12-30	667	1	Backtracking, exponential. The answer can be built directly
