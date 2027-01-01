@@ -1,12 +1,6 @@
 # grind
 
-LeetCode practice in C++20.
-
-- `solutions/` accepted solutions, `<id>.<slug>.cpp`
-- `ref/` data structures and algorithms, see its [index](ref/README.md)
-- `planner.py` picks the problems of the day
-- `problems.tsv` what to practice, by topic, most important topics first
-- `log.tsv` every attempt; to start your own, delete it
+LeetCode practice in C++.
 
 ## Commands
 
@@ -17,15 +11,6 @@ LeetCode practice in C++20.
 ```
 
 Grades: 1 failed, 2 needed help, 3 solved, 4 easy.
-Needs Python 3.12 or newer.
-
-Do them in any order, and as many as you like. When all three are done, three
-more appear. Missed days don't pile up. If you are stuck on a problem, read a
-solution and record a 2, otherwise it stays on the list.
-
-To fix a mistake or add a missed attempt, edit `log.tsv`. The columns are
-separated by tabs, the order of the rows does not matter, and `-` stands for an
-unknown grade.
 
 ## How problems are picked
 
@@ -39,11 +24,3 @@ one kind runs out, the other fills up. The topic itself is not shown.
   the day a topic is due, lower after that. The lowest comes first.
 - A failed problem comes back. Otherwise the next one is unseen, and once a
   topic has none left, the oldest.
-
-## Working on this repository
-
-- C++ flags are in `compile_flags.txt`. clangd reads it by itself, a compiler
-  needs `c++ @compile_flags.txt file.cpp`.
-- Commit scopes: `solutions`, `ref`, `planner`, `log`.
-- When helping with practice: give hints before solutions, review the solution,
-  then log the attempt and commit.
